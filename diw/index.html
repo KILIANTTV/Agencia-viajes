@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Agencia de Viajes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">MiViaje</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="pages/viajes.html">Viajes</a></li>
+                <li><a href="pages/viajes_1dia.html">Viajes 1 Día</a></li>
+                <li><a href="pages/sobre_nosotros.html">Sobre Nosotros</a></li>
+                <li><a href="pages/contacto.html">Contacto</a></li>
+                <li><a href="pages/faq.html">FAQ</a></li>
+                <li><button id="theme-toggle" class="theme-toggle-btn">Modo Oscuro</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Descubre el Mundo<br>con Elegancia</h1>
+            <p>Experiencias de viaje inolvidables diseñadas a tu medida. Tu próxima aventura comienza aquí.</p>
+            <a href="pages/viajes.html" class="cta-button">Ver Destinos</a>
+
+            <section class="city-carousel-section">
+                <h2 class="section-title">Destinos Destacados</h2>
+                <div class="carousel-container">
+                    <div class="carousel-track-container">
+                        <ul class="carousel-track">
+                            <li class="carousel-slide current-slide">
+                                <img class="carousel-image"
+                                    src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80"
+                                    alt="París">
+                                <div class="carousel-caption">
+                                    <h3>París</h3>
+                                    <p>La ciudad de la luz y el romance.</p>
+                                </div>
+                            </li>
+                            <li class="carousel-slide">
+                                <img class="carousel-image"
+                                    src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1200&q=80"
+                                    alt="Tokio">
+                                <div class="carousel-caption">
+                                    <h3>Tokio</h3>
+                                    <p>Donde la tradición se encuentra con el futuro.</p>
+                                </div>
+                            </li>
+                            <li class="carousel-slide">
+                                <img class="carousel-image"
+                                    src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=1200&q=80"
+                                    alt="Nueva York">
+                                <div class="carousel-caption">
+                                    <h3>Nueva York</h3>
+                                    <p>La ciudad que nunca duerme.</p>
+                                </div>
+                            </li>
+                            <li class="carousel-slide">
+                                <img class="carousel-image"
+                                    src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=1200&q=80"
+                                    alt="Roma">
+                                <div class="carousel-caption">
+                                    <h3>Roma</h3>
+                                    <p>Un viaje eterno a través de la historia.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <button class="carousel-button carousel-button--left is-hidden">
+                        <img src="img/left-arrow.svg" alt="Anterior">
+                    </button>
+                    <button class="carousel-button carousel-button--right">
+                        <img src="img/right-arrow.svg" alt="Siguiente">
+                    </button>
+                    <div class="carousel-nav">
+                        <button class="carousel-indicator current-slide"></button>
+                        <button class="carousel-indicator"></button>
+                        <button class="carousel-indicator"></button>
+                        <button class="carousel-indicator"></button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section-content">
+                <div class="grid-container">
+                    <article class="card">
+                        <h3>Destinos Exclusivos</h3>
+                        <p>Acceso a lugares únicos y experiencias que no encontrarás en ninguna otra agencia.</p>
+                        <a href="pages/viajes.html" class="card-link">Explorar &rarr;</a>
+                    </article>
+                    <article class="card">
+                        <h3>Atención 24/7</h3>
+                        <p>Nuestro equipo de expertos está siempre disponible para asistirte en cualquier parte del
+                            mundo.
+                        </p>
+                        <a href="pages/contacto.html" class="card-link">Contáctanos &rarr;</a>
+                    </article>
+                    <article class="card">
+                        <h3>Mejores Precios</h3>
+                        <p>Garantizamos la mejor relación calidad-precio para que disfrutes sin preocupaciones.</p>
+                        <a href="pages/sobre_nosotros.html" class="card-link">Conócenos &rarr;</a>
+                    </article>
+                </div>
+            </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-links">
+                <h3>Legal</h3>
+                <a href="pages/aviso_legal.html">Aviso Legal</a>
+                <a href="pages/politica_privacidad.html">Política de Privacidad</a>
+                <a href="pages/seguro_viajes.html">Seguro de Viajes</a>
+                <a href="pages/seguro_maletas.html">Seguro de Maletas</a>
+            </div>
+            <div class="footer-social">
+                <h3>Síguenos</h3>
+                <a href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="#" target="_blank" rel="noopener noreferrer">Facebook</a>
+                <a href="#" target="_blank" rel="noopener noreferrer">Twitter</a>
+            </div>
+            <div class="footer-newsletter">
+                <h3>Newsletter</h3>
+                <p>Suscríbete para recibir ofertas exclusivas.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" id="newsletter-email" placeholder="Tu correo electrónico" required>
+                    <button type="submit">Suscribirse</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MiViaje. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

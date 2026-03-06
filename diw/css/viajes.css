@@ -1,0 +1,268 @@
+.destinations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2.5rem;
+}
+
+.destination-card {
+    background-color: var(--card-bg);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-soft);
+    transition: var(--transition);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.destination-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-hover);
+}
+
+.destination-image {
+    width: 100%;
+    height: 220px;
+    background: linear-gradient(45deg, #eef2f3, #e0e7ea);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-light);
+    font-weight: 500;
+    font-size: 1.1rem;
+}
+
+.destination-info {
+    padding: 2rem;
+}
+
+.destination-info h3 {
+    color: var(--text-dark);
+    margin-bottom: 0.75rem;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.destination-info p {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+}
+
+.destination-price {
+    color: var(--secondary-blue);
+    font-size: 1.3rem;
+    font-weight: 800;
+    display: block;
+    text-align: right;
+}
+
+.destination-detail {
+    background-color: var(--card-bg);
+    border-radius: var(--border-radius);
+    padding: 3rem;
+    margin: 2rem 0;
+    box-shadow: var(--shadow-soft);
+}
+
+.destination-detail h2 {
+    font-size: 2.2rem;
+    color: var(--text-dark);
+    margin-bottom: 2.5rem;
+    text-align: center;
+    font-weight: 700;
+}
+
+.trip-info {
+    margin-bottom: 2.5rem;
+    padding: 1.5rem;
+    background-color: var(--bg-light);
+    border-left: 4px solid var(--secondary-blue);
+    border-radius: 0.5rem;
+}
+
+.trip-info h3 {
+    color: var(--secondary-blue);
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.trip-info p {
+    color: var(--text-light);
+    line-height: 1.6;
+    font-size: 1rem;
+    margin: 0;
+}
+
+.trip-info ul {
+    color: var(--text-light);
+    padding-left: 1.5rem;
+    margin: 0;
+}
+
+.trip-info ul li {
+    margin-bottom: 0.75rem;
+    line-height: 1.5;
+    font-size: 1rem;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    margin-top: 3rem;
+    flex-wrap: wrap;
+}
+
+.btn-back, .btn-booking {
+    padding: 1rem 2rem;
+    border-radius: var(--border-radius);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: var(--transition);
+    display: inline-block;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-back {
+    background-color: transparent;
+    color: var(--secondary-blue);
+    border: 2px solid var(--secondary-blue);
+}
+
+.btn-back:hover {
+    background-color: var(--secondary-blue);
+    color: white;
+    transform: translateY(-2px);
+}
+
+.btn-booking {
+    background-color: var(--secondary-blue);
+    color: white;
+}
+
+.btn-booking:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-hover);
+}
+
+@media (max-width: 768px) {
+    .destination-detail {
+        padding: 1.5rem;
+    }
+
+    .destination-detail h2 {
+        font-size: 1.8rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .trip-info {
+        padding: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .trip-info h3 {
+        font-size: 1.2rem;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .btn-back, .btn-booking {
+        width: 100%;
+        text-align: center;
+    }
+
+    .destinations-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .destination-image {
+        height: 180px;
+        font-size: 1rem;
+    }
+
+    .destination-info {
+        padding: 1.5rem;
+    }
+
+    .destination-info h3 {
+        font-size: 1.2rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .destination-info p {
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+    }
+
+    .destination-price {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .destination-detail {
+        padding: 1rem;
+    }
+
+    .destination-detail h2 {
+        font-size: 1.5rem;
+        margin-bottom: 1.2rem;
+    }
+
+    .trip-info {
+        padding: 0.75rem;
+        margin-bottom: 1rem;
+    }
+
+    .trip-info h3 {
+        font-size: 1.1rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .trip-info ul li {
+        font-size: 0.9rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .trip-info p {
+        font-size: 0.9rem;
+    }
+
+    .action-buttons {
+        gap: 0.75rem;
+        margin-top: 2rem;
+    }
+
+    .btn-back, .btn-booking {
+        padding: 0.8rem 1.5rem;
+        font-size: 0.9rem;
+    }
+
+    .destinations-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .destination-image {
+        height: 150px;
+    }
+
+    .destination-info {
+        padding: 1rem;
+    }
+
+    .destination-info h3 {
+        font-size: 1.1rem;
+    }
+
+    .destination-info p {
+        font-size: 0.85rem;
+    }
+}

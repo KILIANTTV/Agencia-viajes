@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viajes a África - Mi Viaje</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/viajes.css">
+    <link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="../index.html" class="logo">MiViaje</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="viajes.html" class="active">Viajes</a></li>
+                <li><a href="viajes_1dia.html">Viajes 1 Día</a></li>
+                <li><a href="sobre_nosotros.html">Sobre Nosotros</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><button id="theme-toggle" class="theme-toggle-btn">Modo Oscuro</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" style="background: radial-gradient(circle at top right, #e67e22, #d35400);">
+            <h1>Descubre África</h1>
+            <p>Naturaleza salvaje y culturas ancestrales.</p>
+        </section>
+
+        <section class="section-content">
+            <h2 class="section-title">Destinos Destacados</h2>
+            <div class="destinations-grid" id="cities-container">
+                <!-- Las ciudades se cargarán dinámicamente aquí -->
+            </div>
+        </section>
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            fetch('../php/get_ciudades.php?continente_id=5')
+                .then(response => response.json())
+                .then(data => {
+                    const container = document.getElementById('cities-container');
+                    data.forEach(ciudad => {
+                        const card = document.createElement('a');
+                        card.href = ciudad.page_url;
+                        card.style.textDecoration = 'none';
+                        card.style.color = 'inherit';
+                        card.innerHTML = `
+                            <article class="destination-card">
+                                <div class="destination-image" style="background-image: url('../${ciudad.imagen}'); background-size: cover; background-position: center; position: relative;">
+                                    <span style="background: rgba(0,0,0,0.5); padding: 5px 10px; border-radius: 4px; color: white;">${ciudad.nombre}</span>
+                                </div>
+                                <div class="destination-info">
+                                    <h3>${ciudad.nombre}</h3>
+                                    <p>${ciudad.descripcion}</p>
+                                    <span class="destination-price">Ver Detalles &rarr;</span>
+                                </div>
+                            </article>
+                        `;
+                        container.appendChild(card);
+                    });
+                })
+                .catch(error => console.error('Error al cargar las ciudades:', error));
+        });
+    </script>
+    </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-links">
+                <h3>Legal</h3>
+                <a href="aviso_legal.html">Aviso Legal</a>
+                <a href="politica_privacidad.html">Política de Privacidad</a>
+                <a href="seguro_viajes.html">Seguro de Viajes</a>
+                <a href="seguro_maletas.html">Seguro de Maletas</a>
+            </div>
+            <div class="footer-social">
+                <h3>Síguenos</h3>
+                <a href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="#" target="_blank" rel="noopener noreferrer">Facebook</a>
+                <a href="#" target="_blank" rel="noopener noreferrer">Twitter</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MiViaje. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

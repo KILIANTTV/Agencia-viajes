@@ -1,0 +1,586 @@
+.about-section {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.about-text {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: var(--text-light);
+    margin-bottom: 4rem;
+    text-align: center;
+}
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin: 4rem 0;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-soft);
+    position: relative;
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.stat-item:hover {
+    transform: translateY(-10px);
+}
+
+.stat-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary-blue), var(--secondary-blue));
+}
+
+.stat-number {
+    display: block;
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: var(--primary-blue);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+/* Nuevas secciones expandidas */
+.mission-vision-values {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin: 3rem 0;
+}
+
+.mission-box,
+.vision-box,
+.values-box {
+    padding: 2.5rem;
+    border-radius: var(--border-radius);
+    background: var(--card-bg);
+    box-shadow: var(--shadow-soft);
+    transition: var(--transition);
+}
+
+.mission-box:hover,
+.vision-box:hover,
+.values-box:hover {
+    box-shadow: var(--shadow-medium);
+    transform: translateY(-5px);
+}
+
+.mission-box h3,
+.vision-box h3,
+.values-box h3 {
+    color: var(--primary-blue);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.values-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.values-box li {
+    margin-bottom: 1rem;
+    padding-left: 1.5rem;
+    position: relative;
+    line-height: 1.6;
+}
+
+.values-box li:before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--primary-blue);
+    font-weight: bold;
+}
+
+.why-choose-us {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2.5rem;
+    margin: 3rem 0;
+}
+
+.feature-item {
+    padding: 2rem;
+    background: linear-gradient(135deg, rgba(44, 62, 80, 0.05), rgba(52, 152, 219, 0.05));
+    border-left: 4px solid var(--primary-blue);
+    border-radius: 8px;
+    transition: var(--transition);
+}
+
+.feature-item:hover {
+    border-left-color: var(--secondary-blue);
+    background: linear-gradient(135deg, rgba(44, 62, 80, 0.1), rgba(52, 152, 219, 0.1));
+}
+
+.feature-item h4 {
+    color: var(--primary-blue);
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.feature-item p {
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+.team-categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+    margin: 3rem 0;
+}
+
+.team-item {
+    padding: 2.5rem;
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-soft);
+    transition: var(--transition);
+}
+
+.team-item:hover {
+    box-shadow: var(--shadow-medium);
+    transform: translateY(-8px);
+}
+
+.team-item h4 {
+    color: var(--primary-blue);
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.team-item p {
+    color: var(--text-light);
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.achievements {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin: 3rem 0;
+}
+
+.achievement {
+    padding: 2.5rem;
+    text-align: center;
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-soft);
+    transition: var(--transition);
+}
+
+.achievement:hover {
+    box-shadow: var(--shadow-medium);
+    transform: scale(1.05);
+}
+
+.achievement-icon {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.achievement h4 {
+    color: var(--primary-blue);
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.achievement p {
+    color: var(--text-light);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.commitments-list {
+    list-style: none;
+    padding: 0;
+    margin: 2rem 0;
+}
+
+.commitments-list li {
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    background: rgba(52, 152, 219, 0.1);
+    border-left: 4px solid var(--primary-blue);
+    border-radius: 4px;
+    line-height: 1.7;
+    color: var(--text-light);
+}
+
+.commitments-list strong {
+    color: var(--primary-blue);
+    font-weight: 700;
+}
+
+.testimonials {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2.5rem;
+    margin: 3rem 0;
+}
+
+.testimonial {
+    padding: 2.5rem;
+    background: linear-gradient(135deg, var(--card-bg), rgba(52, 152, 219, 0.05));
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-soft);
+    border-top: 3px solid var(--primary-blue);
+    transition: var(--transition);
+}
+
+.testimonial:hover {
+    box-shadow: var(--shadow-medium);
+    transform: translateY(-5px);
+}
+
+.quote {
+    font-size: 1.1rem;
+    color: var(--text-light);
+    font-style: italic;
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+}
+
+.quote::before {
+    content: '"';
+    font-size: 3rem;
+    color: var(--primary-blue);
+    opacity: 0.3;
+    line-height: 0;
+}
+
+.author {
+    color: var(--primary-blue);
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.company-info {
+    padding: 2.5rem;
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-soft);
+}
+
+.company-info p {
+    margin-bottom: 1.2rem;
+    color: var(--text-light);
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+.company-info strong {
+    color: var(--primary-blue);
+    font-weight: 700;
+}
+
+.cta-button {
+    padding: 1rem 2.5rem;
+    background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+    color: white;
+    text-decoration: none;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    transition: var(--transition);
+    box-shadow: var(--shadow-soft);
+}
+
+.cta-button:hover {
+    box-shadow: var(--shadow-medium);
+    transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+    .about-section {
+        margin: 2rem auto;
+        padding: 0 1.5rem;
+    }
+
+    .about-text {
+        font-size: 1rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .stats-container {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 1.5rem;
+        margin: 2.5rem 0;
+    }
+
+    .stat-item {
+        padding: 2rem 1rem;
+    }
+
+    .stat-number {
+        font-size: 2.5rem;
+    }
+
+    .stat-label {
+        font-size: 0.8rem;
+    }
+
+    .mission-vision-values {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .mission-box,
+    .vision-box,
+    .values-box {
+        padding: 1.5rem;
+    }
+
+    .mission-box h3,
+    .vision-box h3,
+    .values-box h3 {
+        font-size: 1.3rem;
+    }
+
+    .why-choose-us {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .feature-item {
+        padding: 1.5rem;
+    }
+
+    .feature-item h4 {
+        font-size: 1.1rem;
+    }
+
+    .team-categories {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .team-item {
+        padding: 1.5rem;
+    }
+
+    .achievements {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 1.5rem;
+    }
+
+    .achievement {
+        padding: 1.5rem;
+    }
+
+    .achievement-icon {
+        font-size: 2.5rem;
+    }
+
+    .achievement h4 {
+        font-size: 0.95rem;
+    }
+
+    .testimonials {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .testimonial {
+        padding: 1.5rem;
+    }
+
+    .quote {
+        font-size: 1rem;
+    }
+
+    .company-info {
+        padding: 1.5rem;
+    }
+
+    .company-info p {
+        font-size: 0.95rem;
+        margin-bottom: 1rem;
+    }
+
+    .cta-button {
+        padding: 0.9rem 2rem;
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-section {
+        margin: 1.5rem auto;
+        padding: 0 1rem;
+    }
+
+    .about-text {
+        font-size: 0.95rem;
+        line-height: 1.6;
+        margin-bottom: 2rem;
+    }
+
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+        margin: 2rem 0;
+    }
+
+    .stat-item {
+        padding: 1.5rem 1rem;
+    }
+
+    .stat-number {
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .stat-label {
+        font-size: 0.75rem;
+    }
+
+    .mission-vision-values {
+        gap: 1rem;
+    }
+
+    .mission-box,
+    .vision-box,
+    .values-box {
+        padding: 1.2rem;
+    }
+
+    .mission-box h3,
+    .vision-box h3,
+    .values-box h3 {
+        font-size: 1.1rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .mission-box p,
+    .vision-box p {
+        font-size: 0.9rem;
+    }
+
+    .values-box li {
+        font-size: 0.9rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .why-choose-us {
+        gap: 1rem;
+    }
+
+    .feature-item {
+        padding: 1.2rem;
+    }
+
+    .feature-item h4 {
+        font-size: 1rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .feature-item p {
+        font-size: 0.9rem;
+    }
+
+    .team-categories {
+        gap: 1rem;
+    }
+
+    .team-item {
+        padding: 1.2rem;
+    }
+
+    .team-item h4 {
+        font-size: 1rem;
+    }
+
+    .team-item p {
+        font-size: 0.85rem;
+    }
+
+    .achievements {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .achievement {
+        padding: 1.2rem;
+    }
+
+    .achievement-icon {
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .achievement h4 {
+        font-size: 0.9rem;
+        margin-bottom: 0.4rem;
+    }
+
+    .achievement p {
+        font-size: 0.8rem;
+    }
+
+    .commitments-list li {
+        padding: 1rem;
+        margin-bottom: 0.8rem;
+        font-size: 0.9rem;
+    }
+
+    .testimonials {
+        gap: 1rem;
+    }
+
+    .testimonial {
+        padding: 1.2rem;
+    }
+
+    .quote {
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+    }
+
+    .author {
+        font-size: 0.85rem;
+    }
+
+    .company-info {
+        padding: 1.2rem;
+    }
+
+    .company-info p {
+        font-size: 0.9rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .cta-button {
+        padding: 0.8rem 1.5rem;
+        font-size: 0.9rem;
+        width: 100%;
+        text-align: center;
+    }
+}

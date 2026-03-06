@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viajes de 1 Día en España - MiViaje</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/viajes.css">
+    <link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="../index.html" class="logo">MiViaje</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="viajes.html">Viajes</a></li>
+                <li><a href="viajes_1dia.html" class="active">Viajes 1 Día</a></li>
+                <li><a href="sobre_nosotros.html">Sobre Nosotros</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><button id="theme-toggle" class="theme-toggle-btn">Modo Oscuro</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" style="background: linear-gradient(135deg, #d4a574 0%, #c91f23 100%);">
+            <h1>Viajes de 1 Día en España</h1>
+            <p>Explora los destinos más bellos de España en una sola jornada.</p>
+        </section>
+
+        <section class="section-content">
+            <h2 class="section-title">Destinos Españoles para Escapes de 1 Día</h2>
+            <div class="destinations-grid" id="viajes-grid">
+                <!-- Se cargará dinámicamente desde la BDD -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-links">
+                <h3>Legal</h3>
+                <a href="aviso_legal.html">Aviso Legal</a>
+                <a href="politica_privacidad.html">Política de Privacidad</a>
+                <a href="seguro_viajes.html">Seguro de Viajes</a>
+                <a href="seguro_maletas.html">Seguro de Maletas</a>
+            </div>
+            <div class="footer-social">
+                <h3>Síguenos</h3>
+                <a href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="#" target="_blank" rel="noopener noreferrer">Facebook</a>
+                <a href="#" target="_blank" rel="noopener noreferrer">Twitter</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MiViaje. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const grid = document.getElementById('viajes-grid');
+
+            try {
+                const response = await fetch('../php/get_viajes1dia.php');
+                const viajes = await response.json();
+
+                if (viajes.error) {
+                    grid.innerHTML = `<p class="error-message">${viajes.error}</p>`;
+                    return;
+                }
+
+                viajes.forEach(viaje => {
+                    const card = `
+                        <a href="${viaje.page_url}" style="text-decoration: none; color: inherit;">
+                            <article class="destination-card">
+                                <div class="destination-image" style="background-image: url('../${viaje.imagen}'); background-size: cover; background-position: center;">
+                                    ${viaje.nombre}
+                                </div>
+                                <div class="destination-info">
+                                    <h3>${viaje.nombre}</h3>
+                                    <p>${viaje.descripcion}</p>
+                                    <span class="destination-price">${viaje.precio}</span>
+                                </div>
+                            </article>
+                        </a>
+                    `;
+                    grid.innerHTML += card;
+                });
+            } catch (error) {
+                console.error('Error al cargar los viajes:', error);
+                grid.innerHTML = '<p class="error-message">Error al cargar los destinos. Por favor, inténtalo de nuevo más tarde.</p>';
+            }
+        });
+    </script>
+</body>
+
+</html>
